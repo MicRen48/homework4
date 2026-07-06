@@ -1,0 +1,11 @@
+D:\4\yutja\homework4\FileProcessing\obj\Debug\FileProcessing.csproj.AssemblyReference.cache
+D:\4\yutja\homework4\FileProcessing\obj\Debug\FileProcessing.frmTextView.resources
+D:\4\yutja\homework4\FileProcessing\obj\Debug\FileProcessing.Properties.Resources.resources
+D:\4\yutja\homework4\FileProcessing\obj\Debug\FileProcessing.csproj.GenerateResource.cache
+D:\4\yutja\homework4\FileProcessing\obj\Debug\FileProcessing.csproj.CoreCompileInputs.cache
+D:\4\yutja\homework4\FileProcessing\bin\Debug\malware_500.csv
+D:\4\yutja\homework4\FileProcessing\bin\Debug\FileProcessing.exe.config
+D:\4\yutja\homework4\FileProcessing\bin\Debug\FileProcessing.exe
+D:\4\yutja\homework4\FileProcessing\bin\Debug\FileProcessing.pdb
+D:\4\yutja\homework4\FileProcessing\obj\Debug\FileProcessing.exe
+D:\4\yutja\homework4\FileProcessing\obj\Debug\FileProcessing.pdb
